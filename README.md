@@ -1,10 +1,10 @@
 # Harmonic representations and ball rigidity for Clifford Szegő kernels
 
-**Ren Hu** · Lean 4 and Mathlib
+**Ren Hu** · [Hexagon 2612.11886v1](https://hexagonmath.org/2612.11886v1) · [PDF](https://hexagonmath.org/pdf/2612.11886v1) · December 30, 2026
 
 [Main theorems](lean/domain/SzegoDomain/MainTwo.lean) · [Verification guide and theorem index](docs/verification.md) · [Axiom checks](lean/domain/Check.lean)
 
-The paper studies a boundary decomposition proposed by [Bernstein and Lanzani](https://doi.org/10.1155/S0161171202011870). The decomposition specifies boundary traces. We ask when multipliers with the specified inverse traces, fixed independently of the data, give harmonic functions in the interior.
+This repository formalizes the main results of the paper in Lean 4 with Mathlib. The paper studies a boundary decomposition proposed by [Bernstein and Lanzani](https://doi.org/10.1155/S0161171202011870). The decomposition specifies boundary traces. We ask when multipliers with the specified inverse traces, fixed independently of the data, give harmonic functions in the interior.
 
 ## The result
 
@@ -43,6 +43,16 @@ The check prints theorem statements and checks the axiom dependencies of all dec
 
 The [verification guide](docs/verification.md) connects the numbered results to Lean declarations, describes differences between the formal and written proofs, and gives the separate Lean 4.28.0 check for the shared library.
 
-## Citation
+## Cite the paper
 
-Use [CITATION.cff](CITATION.cff) for the software citation. The accompanying paper is *Harmonic representations and ball rigidity for Clifford Szegő kernels* by Ren Hu.
+```bibtex
+@misc{Hu2026CliffordSzego,
+  author       = {Hu, Ren},
+  title        = {Harmonic representations and ball rigidity for {Clifford} {Szeg\H{o}} kernels},
+  year         = {2026},
+  howpublished = {Hexagon preprint 2612.11886v1},
+  url          = {https://hexagonmath.org/2612.11886v1}
+}
+```
+
+[Hexagon BibTeX export](https://hexagonmath.org/api/bibtex/2612.11886v1) · [Software and paper metadata](CITATION.cff)

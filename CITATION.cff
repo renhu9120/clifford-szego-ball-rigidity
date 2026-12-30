@@ -1,11 +1,25 @@
 cff-version: 1.2.0
-message: "Please cite this software and the accompanying paper when using this formalization."
+message: "If you use this Lean formalization, please cite the accompanying Hexagon preprint."
 title: "Lean 4 formalization of harmonic representations and ball rigidity for Clifford Szegő kernels"
 type: software
 authors:
   - family-names: Hu
     given-names: Ren
 repository-code: "https://github.com/renhu9120/clifford-szego-ball-rigidity"
+url: "https://hexagonmath.org/2612.11886v1"
+preferred-citation:
+  type: report
+  title: "Harmonic representations and ball rigidity for Clifford Szegő kernels"
+  authors:
+    - family-names: Hu
+      given-names: Ren
+  institution:
+    name: Hexagon
+  number: "2612.11886v1"
+  year: 2026
+  month: 12
+  date-released: "2026-12-30"
+  url: "https://hexagonmath.org/2612.11886v1"
 keywords:
   - "Clifford analysis"
   - "Szegő kernel"

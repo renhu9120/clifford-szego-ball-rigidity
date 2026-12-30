@@ -4,7 +4,7 @@ The entry point for the paper is [SzegoDomain.lean](../lean/domain/SzegoDomain.l
 
 ## Read the classification
 
-Start with [MainTwo.lean](../lean/domain/SzegoDomain/MainTwo.lean). The name `MainTwo` dates from an earlier draft. The table below uses the current numbering. The main classification is Theorem 3.1. The interior inverse results are Theorem 7.3 and Proposition 7.4.
+Start with [MainTwo.lean](../lean/domain/SzegoDomain/MainTwo.lean). The name `MainTwo` dates from an earlier draft. The table below follows [Hexagon 2612.11886v1](https://hexagonmath.org/2612.11886v1) ([PDF](https://hexagonmath.org/pdf/2612.11886v1)). The main classification is Theorem 3.1. The interior inverse results are Theorem 7.3 and Proposition 7.4.
 
 Lean uses the ambient dimension $d=n+1$ in the paravector model. The hypothesis `1 < n` means $d\geq 3$. The theorem `Para.MainTwo.bounded_open` takes an open, bounded, connected set with [local regular defining functions](../lean/domain/SzegoDomain/LocalDomainNormals.lean). It supplies a [global realization](../lean/domain/SzegoDomain/LocalDomain.lean) and shows that the outer normal and full surface measure [agree across realizations](../lean/domain/SzegoDomain/LocalDomainInvariant.lean). The pole ranges over the entire domain. Holes are allowed.
 
