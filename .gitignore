@@ -1,0 +1,20 @@
+# Lean build products and dependency checkouts
+.lake/
+*.olean
+*.olean.*
+*.ilean
+*.ir
+*.trace
+*.out
+*.log
+
+# Local tools and editor state
+.elan/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.env
+.env.*
